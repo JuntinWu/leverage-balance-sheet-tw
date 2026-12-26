@@ -53,3 +53,5 @@
 ## 相關工具
 
 - [passbook-chart（存摺買賣點）](https://github.com/JuntinWu/passbook-chart)：匯入集保 e存摺 PDF，在 K 線圖上標出自己的買進、賣出點位，含分價買賣量、均價線與加碼計畫。填表用本 skill，看買點與加碼位置用它。
+
+更多槓桿投資工具見[工具組入口](https://juntinwu.github.io/leverage-toolkit-tw/)。
